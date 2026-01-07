@@ -1,0 +1,646 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BuildForCoders | Build • Grow • Innovate</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Transform your ideas into production-ready software with expert development services.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'build4app/css/index.css' %}">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="{% static 'build4app/img/favicon.ico' %}">
+</head>
+
+<body>
+    <!-- Animated Background Elements -->
+    <div class="bg-grid"></div>
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+    
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <span class="loader-text">Loading...</span>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="glass-nav">
+        <div class="nav-container">
+            <div class="logo-wrapper">
+            <div class="logo-icon">
+                <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+                    <!-- Rocket body -->
+                    <path d="M18 8L20 12H16L18 8Z" fill="#4F46E5"/>
+                    <!-- Code brackets -->
+                    <path d="M10 14C8.5 14 7 15.5 7 17V19C7 20.5 8.5 22 10 22" stroke="#4F46E5" stroke-width="2"/>
+                    <path d="M26 14C27.5 14 29 15.5 29 17V19C29 20.5 27.5 22 26 22" stroke="#4F46E5" stroke-width="2"/>
+                    <!-- Hammer/Tool handle -->
+                    <rect x="16" y="12" width="4" height="12" rx="2" fill="#4F46E5"/>
+                    <!-- Tool head -->
+                    <rect x="14" y="24" width="8" height="2" rx="1" fill="#4F46E5"/>
+                </svg>
+            </div>
+            <h1 class="logo-text">
+                <span class="build">Build</span>
+                <span class="for">For</span>
+                <span class="coders">Coders</span>
+            </h1>
+        </div>
+            
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#technologies" class="nav-link">Tech Stack</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li>
+                    <a href="#get-started" class="btn btn-outline btn-small">
+                        <i class="fas fa-rocket"></i> Start Project
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                {% comment %} <div class="hero-badge">
+                    <span class="badge-text">🚀 Premium Development Services</span>
+                </div> {% endcomment %}
+                
+                <h2 class="hero-title">
+                    <span class="gradient-text">Build</span> Your Digital 
+                    <span class="typing-container">
+                        <span class="typing-text" id="typing"></span>
+                        <span class="cursor"></span>
+                    </span>
+                </h2>
+                
+                <p class="hero-subtitle">
+                    Transform your ideas into <span class="highlight">scalable, production-ready software</span> 
+                    with our expert development team. From concept to deployment, we deliver excellence.
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number" data-count="150">0</div>
+                        <div class="stat-label">Projects Delivered</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="98">0</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number" data-count="15">0</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <a href="#get-started" class="btn btn-primary btn-large btn-glow">
+                        <i class="fas fa-lightbulb"></i> Start Your Project
+                    </a>
+                    <a href="#projects" class="btn btn-outline btn-large">
+                        <i class="fas fa-eye"></i> View Our Work
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="floating-cube">
+                    <div class="cube-face front"><i class="fas fa-rocket"></i></div>
+                    <div class="cube-face back"><i class="fas fa-code"></i></div>
+                    <div class="cube-face top"><i class="fas fa-bolt"></i></div>
+                    <div class="cube-face bottom"><i class="fas fa-cogs"></i></div>
+                    <div class="cube-face left"><i class="fas fa-chart-line"></i></div>
+                    <div class="cube-face right"><i class="fas fa-server"></i></div>
+                </div>
+                <div class="hero-orbits">
+                    <div class="orbit orbit-1"></div>
+                    <div class="orbit orbit-2"></div>
+                    <div class="orbit orbit-3"></div>
+                </div>
+                <div class="floating-icons">
+                    <div class="icon"><i class="fab fa-python"></i></div>
+                    <div class="icon"><i class="fab fa-react"></i></div>
+                    <div class="icon"><i class="fab fa-js"></i></div>
+                    <div class="icon"><i class="fab fa-node-js"></i></div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to explore</p>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class="services-section" id="services">
+        <div class="section-header">
+            <h3 class="section-subtitle">Our Process</h3>
+            <h2 class="section-title">You Imagine. <span class="gradient-text">We Build.</span></h2>
+            <p class="section-description">
+                A seamless journey from idea to production-ready software
+            </p>
+        </div>
+        
+        <div class="services-timeline">
+            <div class="timeline-line"></div>
+            
+            <div class="service-card" data-step="1">
+                <div class="service-icon">
+                    <i class="fas fa-lightbulb"></i>
+                </div>
+                <div class="service-content">
+                    <h4>Idea Discussion</h4>
+                    <p>We analyze your concept and define the optimal solution</p>
+                </div>
+            </div>
+            
+            <div class="service-card" data-step="2">
+                <div class="service-icon">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <div class="service-content">
+                    <h4>System Design</h4>
+                    <p>Architecture planning and technology selection</p>
+                </div>
+            </div>
+            
+            <div class="service-card" data-step="3">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <div class="service-content">
+                    <h4>Development</h4>
+                    <p>Agile development with regular updates</p>
+                </div>
+            </div>
+            
+            <div class="service-card" data-step="4">
+                <div class="service-icon">
+                    <i class="fas fa-rocket"></i>
+                </div>
+                <div class="service-content">
+                    <h4>Deployment</h4>
+                    <p>Production deployment with CI/CD pipeline</p>
+                </div>
+            </div>
+            
+            <div class="service-card" data-step="5">
+                <div class="service-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="service-content">
+                    <h4>Support & Maintenance</h4>
+                    <p>Ongoing support and regular updates</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Tech Stack Section -->
+    <section class="tech-section" id="technologies">
+        <div class="section-header">
+            <h2 class="section-title">Mastering <span class="gradient-text">Modern Tech Stack</span></h2>
+            <p class="section-description">
+                We choose the right tools for your specific needs
+            </p>
+        </div>
+        
+        <div class="tech-grid">
+            <div class="tech-card python" data-tech="python">
+                <div class="tech-icon">
+                    <i class="fab fa-python"></i>
+                </div>
+                <h4>Python</h4>
+                <p>AI, Automation & Backend Systems</p>
+                <div class="tech-level">
+                    <div class="level-bar" style="width: 95%"></div>
+                </div>
+            </div>
+            
+            <div class="tech-card django" data-tech="django">
+                <div class="tech-icon">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <h4>Django/Flask</h4>
+                <p>Web Apps & APIs</p>
+                <div class="tech-level">
+                    <div class="level-bar" style="width: 90%"></div>
+                </div>
+            </div>
+            
+            <div class="tech-card react" data-tech="react">
+                <div class="tech-icon">
+                    <i class="fab fa-react"></i>
+                </div>
+                <h4>React/Next.js</h4>
+                <p>Modern Frontend Solutions</p>
+                <div class="tech-level">
+                    <div class="level-bar" style="width: 88%"></div>
+                </div>
+            </div>
+            
+            <div class="tech-card flutter" data-tech="flutter">
+                <div class="tech-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h4>Flutter</h4>
+                <p>Cross-platform Mobile Apps</p>
+                <div class="tech-level">
+                    <div class="level-bar" style="width: 85%"></div>
+                </div>
+            </div>
+            
+            <div class="tech-card dotnet" data-tech="dotnet">
+                <div class="tech-icon">
+                    <i class="fab fa-microsoft"></i>
+                </div>
+                <h4>.NET Core</h4>
+                <p>Enterprise Applications</p>
+                <div class="tech-level">
+                    <div class="level-bar" style="width: 82%"></div>
+                </div>
+            </div>
+            
+            <div class="tech-card nodejs" data-tech="nodejs">
+                <div class="tech-icon">
+                    <i class="fab fa-node-js"></i>
+                </div>
+                <h4>Node.js</h4>
+                <p>Real-time Applications</p>
+                <div class="tech-level">
+                    <div class="level-bar" style="width: 87%"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Project Showcase -->
+    {% comment %} <section class="projects-section" id="projects">
+        <div class="section-header">
+            <h2 class="section-title">Our <span class="gradient-text">Featured Work</span></h2>
+            <p class="section-description">
+                Real solutions for real problems
+            </p>
+        </div>
+        
+        <div class="projects-grid">
+        {% for project in projects %}
+        <div class="project-card">
+            <div class="project-image">
+                <div class="project-bg"
+                    style="background: linear-gradient(135deg,
+                    {{ project.gradient_start }} 0%,
+                    {{ project.gradient_end }} 100%);">
+                </div>
+            </div>
+
+            <div class="project-content">
+                <h4>{{ project.title }}</h4>
+                <p>{{ project.short_description }}</p>
+
+                {% if project.case_study_url %}
+                <a href="{{ project.case_study_url }}" class="project-link">
+                    View Case Study <i class="fas fa-arrow-right"></i>
+                </a>
+                {% endif %}
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+
+    </section> {% endcomment %}
+
+    <!-- Project Showcase -->
+    <section class="projects-section" id="projects">
+        <div class="section-header">
+            <h2 class="section-title">Our <span class="gradient-text">Featured Work</span></h2>
+            <p class="section-description">
+                Real solutions for real problems
+            </p>
+        </div>
+        
+        <div class="projects-grid">
+            {% for project in projects %}
+            <div class="project-card">
+                <div class="project-image">
+                    {% if project.image %}
+                        <!-- Display uploaded image -->
+                        <img src="{{ project.image.url }}" 
+                            alt="{{ project.image }}" 
+                            class="project-img"
+                            loading="lazy">
+                    {% else %}
+                        <!-- Fallback to gradient if no image -->
+                        <div class="project-bg"
+                            style="background: linear-gradient(135deg,
+                            {{ project.gradient_start }} 0%,
+                            {{ project.gradient_end }} 100%);">
+                        </div>
+                    {% endif %}
+                    
+                    <!-- Image overlay effect -->
+                    <div class="project-overlay">
+                        <div class="overlay-content">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>View Details</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-content">
+                    <h4>{{ project.title }}</h4>
+                    <p>{{ project.short_description }}</p>
+
+                    {% if project.case_study_url %}
+                    <a href="{{ project.case_study_url }}" class="project-link">
+                        View Case Study <i class="fas fa-arrow-right"></i>
+                    </a>
+                    {% endif %}
+                </div>
+            </div>
+            {% empty %}
+            <div class="no-projects">
+                <i class="fas fa-code-branch"></i>
+                <h4>No projects yet</h4>
+                <p>Check back soon for our latest work!</p>
+            </div>
+            {% endfor %}
+        </div>
+    </section>
+    
+    <!-- Contact Form -->
+    <section class="contact-section" id="get-started">
+        <div class="contact-container">
+            <div class="contact-info">
+                <h2>Let's Build <span class="gradient-text">Together</span></h2>
+                <p class="contact-description">
+                    Share your vision with us. We'll analyze it and provide a 
+                    detailed proposal within 24 hours.
+                </p>
+                
+                <div class="contact-features">
+                    <div class="feature">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h5>Fast Response</h5>
+                            <p>Get initial feedback within hours</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-shield-alt"></i>
+                        <div>
+                            <h5>NDA Protected</h5>
+                            <p>Your idea is safe with us</p>
+                        </div>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-chart-line"></i>
+                        <div>
+                            <h5>Free Consultation</h5>
+                            <p>No obligation initial discussion</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <form class="contact-form" id="ideaForm" method="POST">
+                {% csrf_token %}                
+                <div class="form-group">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <i class="fas fa-user"></i>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" name="email" placeholder="Your Email" required>
+                    <i class="fas fa-envelope"></i>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" name="phone" placeholder="Phone Number">
+                    <i class="fas fa-phone"></i>
+                </div>
+
+                <div class="form-group">
+                    <select name="project_type" required>
+                        <option value="">Project Type</option>
+                        <option>Web Application</option>
+                        <option>Mobile App</option>
+                        <option>Desktop Software</option>
+                        <option>E-Commerce</option>
+                        <option>AI/ML Solution</option>
+                        <option>Other</option>
+                    </select>
+                    <i class="fas fa-caret-down"></i>
+                </div>
+
+                <div class="form-group">
+                    <textarea name="description" placeholder="Describe your project..." rows="5" required></textarea>
+                    <i class="fas fa-comment"></i>
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox">
+                        <input type="checkbox" name="agree_updates" required>
+                        <span>I agree to receive updates about my project</span>
+                    </label>
+                </div>
+
+                
+                <button type="submit" class="btn btn-primary btn-large btn-submit">
+                    <i class="fas fa-paper-plane"></i> Submit Idea
+                </button>
+            </form>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="section-header">
+            <h2 class="section-title">Why <span class="gradient-text">Choose Us</span></h2>
+            <p class="section-description">
+                We're more than just developers - we're your tech partners
+            </p>
+        </div>
+        
+        <div class="about-grid">
+            <div class="about-card">
+                <div class="about-icon">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h4>Goal-Oriented</h4>
+                <p>We focus on delivering solutions that achieve your business objectives</p>
+            </div>
+            
+            <div class="about-card">
+                <div class="about-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h4>Transparent Process</h4>
+                <p>Regular updates and clear communication throughout the project</p>
+            </div>
+            
+            <div class="about-card">
+                <div class="about-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>Quality Focused</h4>
+                <p>We follow best practices and write maintainable, scalable code</p>
+            </div>
+            
+            <div class="about-card">
+                <div class="about-icon">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h4>Continuous Support</h4>
+                <p>We provide ongoing support even after project completion</p>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#0f172a" fill-opacity="1" d="M0,160L48,149.3C96,139,192,117,288,117.3C384,117,480,139,576,165.3C672,192,768,224,864,224C960,224,1056,192,1152,165.3C1248,139,1344,117,1392,106.7L1440,96L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z"></path>
+            </svg>
+        </div>
+        
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="logo-icon">🚀</div>
+                        <h3>BuildFor<span>Coders</span></h3>
+                    </div>
+                    <p class="footer-tagline">Transforming ideas into exceptional software solutions since 2020</p>
+                </div>
+                
+                <div class="footer-newsletter">
+                    <h4>Stay Updated</h4>
+                    <p>Subscribe to our newsletter for tech insights and updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn btn-primary btn-small">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-links-container">
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h5>Services</h5>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> Web Development</a>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> Mobile Apps</a>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> Custom Software</a>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> API Development</a>
+                        <a href="#services"><i class="fas fa-chevron-right"></i> UI/UX Design</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h5>Technologies</h5>
+                        <a href="#technologies"><i class="fas fa-chevron-right"></i> Python & Django</a>
+                        <a href="#technologies"><i class="fas fa-chevron-right"></i> React & Next.js</a>
+                        <a href="#technologies"><i class="fas fa-chevron-right"></i> Flutter</a>
+                        <a href="#technologies"><i class="fas fa-chevron-right"></i> .NET Core</a>
+                        <a href="#technologies"><i class="fas fa-chevron-right"></i> Node.js</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h5>Company</h5>
+                        <a href="#about"><i class="fas fa-chevron-right"></i> About Us</a>
+                        <a href="#projects"><i class="fas fa-chevron-right"></i> Our Work</a>
+                        <a href="#get-started"><i class="fas fa-chevron-right"></i> Get Started</a>
+                        <a href="#"><i class="fas fa-chevron-right"></i> Blog</a>
+                        <a href="#"><i class="fas fa-chevron-right"></i> Careers</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h5>Contact Info</h5>
+                        <div class="contact-info">
+                            <p><i class="fas fa-map-marker-alt"></i> 123 Tech Street, Silicon Valley</p>
+                            <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                            <p><i class="fas fa-envelope"></i> hello@buildforcoders.com</p>
+                            <p><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="social-links">
+                    <a href="#" class="social-link" title="Twitter">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-link" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="#" class="social-link" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="#" class="social-link" title="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link" title="Discord">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                </div>
+                
+                <div class="footer-copyright">
+                    <p>&copy; 2024 BuildForCoders. All rights reserved.</p>
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <span class="divider">|</span>
+                        <a href="#">Terms of Service</a>
+                        <span class="divider">|</span>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- Confetti Canvas -->
+    <canvas id="confettiCanvas"></canvas>
+    
+    <!-- JS -->
+    <script src="{% static 'build4app/js/index.js' %}"></script>
+</body>
+</html>
